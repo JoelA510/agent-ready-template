@@ -47,8 +47,8 @@ Complete means: [ONE PARAGRAPH, IN USER TERMS — what a user can do when this i
       repository's plan can't enforce one (GitHub Free, private repository), the release
       runbook's settings table records that instead, and nothing claims enforcement
 - [ ] `docs/release-runbook.md` is filled in from its skeleton (the placeholder check prints
-      nothing for it), its "Verify the shipped artifact" steps pass against the deployed
-      environment, and its rollback has been rehearsed once
+      nothing for it), its "Verify the shipped artifact" steps pass for each channel
+      shipping in this milestone, and its rollback has been rehearsed once
 - [ ] An induced error appears in the error reporter with enough context to diagnose
 - [ ] `.env.example` and the typed env module cover every variable the deploy needs
 

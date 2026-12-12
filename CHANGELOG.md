@@ -10,6 +10,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+The release runbook now tracks what users can get in each channel. Projects with
+downloads can verify the package, upgrade and offline behavior separately from a
+web deployment. When updating an existing runbook, compare it with the new skeleton
+and keep the checks that apply to your project.
+
 ## [1.1.0] - 2026-11-23
 
 Projects can now record decisions against Git evidence and check them on pull requests.
