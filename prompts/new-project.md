@@ -323,8 +323,8 @@ and the stack's packs (`npm run check:conformance -- --root <repo>` from a
 template checkout): an exception is a waiver with a reason and an expiry in
 docs/standards/conformance.json, not a failure left standing. Milestone 1 also
 delivers docs/release-runbook.md, finished when it exits: environments,
-settings that live outside the repo, release steps, how to verify the
-shipped artifact (not the config that produced it), and a rehearsed rollback
+settings that live outside the repo, release steps, how to verify what
+users actually receive in each distribution channel, and a rehearsed rollback
 (skeleton: docs/release-runbook.md; incidents get a postmortem from
 docs/postmortem.md). It's written when the pipeline exists, not in Phase 2,
 so it never has to carry placeholders past the bootstrap. No milestone may

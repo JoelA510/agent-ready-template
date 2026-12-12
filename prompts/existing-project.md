@@ -207,7 +207,8 @@ site has no server-side authz or database):
    .github/workflows/ci.yml); do scripts do what their names say; does CI run the
    production runtime version, pinned in one file, and is it still supported
    upstream; config keys dead after a tool upgrade; preview
-   deploys; rollback path; is the shipped artifact ever checked; build
+   deploys; rollback path; whether the intended audience can obtain the
+   tested version through each advertised channel, including downloads; build
    settings that live only in a hosting dashboard (yardstick: ixartz; target
    shape: the release-runbook skeleton, docs/release-runbook.md); on a free
    plan, what each push spends (CI minutes, deployments, preview branches)

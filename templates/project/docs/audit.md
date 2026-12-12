@@ -170,7 +170,10 @@ Runtime: [VERSIONS — local, CI, and production, e.g. Node 22 / 20 / 24]
      that CI reads, and is that version still supported upstream (an end-of-life runtime in CI or
      production is a finding)? Also preview deploys, the
      rollback path, and whether the shipped artifact is ever checked, not just the config that
-     produces it. Build settings that live only in a hosting dashboard (runtime version, build
+     produces it. List the channels promised to users before looking at build output.
+     For each, compare the planned version with what the intended user can actually get.
+     Check that a download matches the tested package and meets its signing policy.
+     Build settings that live only in a hosting dashboard (runtime version, build
      command, env var names) are a finding: nobody reviews or can restore them. The target
      shape is the release-runbook skeleton (docs/release-runbook.md). -->
 

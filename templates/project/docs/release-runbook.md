@@ -25,6 +25,17 @@ Project: **[PROJECT]** · Last verified end to end: [DATE] by [WHO]
 The runtime version is the same in CI, in every environment, and in the pinned version file
 (`.nvmrc`, `.tool-versions`, or equivalent): [CONFIRMED ON DATE / NOT YET — WHY].
 
+## What users can get
+
+<!-- GUIDANCE: Start with the channels promised in the product docs and the app. A list
+     generated from successful builds would omit a missing installer. Keep one row per
+     channel, even for a single website. A private test build can coexist with an older
+     public version. Record both. Keep private links and credentials out of this file. -->
+
+| Channel and audience | Planned version and commit | Version users can get now | Evidence or blocker and owner |
+| --- | --- | --- | --- |
+| [CHANNEL AND AUDIENCE] | [VERSION AND COMMIT] | [VERIFIED VERSION OR UNAVAILABLE] | [CHECK AND DATE OR BLOCKER AND OWNER] |
+
 ## Settings that live outside the repo
 
 <!-- GUIDANCE: Everything a rebuild from this repo alone would get wrong: dashboard build
@@ -48,6 +59,24 @@ The runtime version is the same in CI, in every environment, and in the pinned v
 - [ ] No secret sits behind a public prefix: from a template checkout,
       `npm run check:env -- --root <this repo>` (or the equivalent check this repo runs).
 - [ ] The CHANGELOG entry and any user-facing docs describe what's shipping.
+- [ ] Record a release or hold decision for each channel. Keep unavailable versions
+      out of download links and release announcements.
+
+### Downloads and installed apps
+
+<!-- GUIDANCE: Keep only the checks that apply. Write the exact steps and expected results
+     for each channel. Use a disposable profile and synthetic records. -->
+
+- [ ] Verify the required publisher, signature and timestamp on the final package and
+      installed application wherever the channel requires signing. Record SHA-256 values
+      for the final files. Prove the comparison rejects a changed copy. Repeat acceptance
+      if signing or repackaging changes the bytes.
+- [ ] Test a clean install and confirm the installed version. If offline use is promised,
+      block network access before first launch. Complete the core flow and reopen the
+      saved work. Report attempted connections separately from successful transfers.
+- [ ] Separately, save two distinct records and an export in the previous supported
+      release. Quit, upgrade in place and restart. Verify the new version, both records
+      and the original export. Check isolation from a second account if promised.
 
 ## Release
 
@@ -77,6 +106,10 @@ The runtime version is the same in CI, in every environment, and in the pinned v
       names and for values that should be server-only: [COMMAND].
 - [ ] Scheduled or background jobs produced their output, not just a success status:
       [QUERY OR CHECK].
+- [ ] For downloads, follow the advertised link as the intended user, signed out for
+      a public download. Compare the retrieved file's SHA-256 with the tested build
+      record and recheck required signatures. Withdraw a mismatched file and its link
+      immediately.
 
 ## Rollback
 
@@ -88,6 +121,7 @@ The runtime version is the same in CI, in every environment, and in the pinned v
 - **Takes:** [MINUTES] · **Rehearsed on staging:** [DATE / NOT YET]
 - **Doesn't undo:** [DATA CHANGES, EXTERNAL SIDE EFFECTS, STORE RELEASES]
 - **Data:** [HOW A MIGRATION IS REVERSED OR RECOVERED, OR WHY IT'S FORWARD-ONLY]
+- **Distributed copies:** [HOW TO WITHDRAW LINKS AND RECOVER EXISTING INSTALLATIONS SAFELY, IF APPLICABLE]
 
 ## After an incident
 
